@@ -597,7 +597,7 @@ const [contentData, setContentData] = useState<ContentData>({
 
 
         if (appLoading) {
-    const animatedText = "June is my Month of Divine Mercy - Eccl. 33:17-19".split("");
+    const animatedText = "My Month of Divine Mercy - Eccl. 33:17-19".split("");
 
     return (
         <div className="fixed inset-0 bg-gradient-to-br from-blue-600 via-indigo-600 to-purple-700 flex items-center justify-center z-50">
@@ -1014,14 +1014,15 @@ const [contentData, setContentData] = useState<ContentData>({
                                     ) : (
                                         <p className="leading-relaxed">
                                             {contentData.introduction}
-                                            <div className="flex gap-4">
+                                            <div className="flex flex-wrap gap-2 mt-4">
                                                 <button
                                                 onClick={() =>
                                                     showBibleVersions(
                                                         "Genesis 1:1"
                                                     )
                                                 }
-                                            className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 mt-2 rounded-lg transition flex items-center gap-2 text-sm"
+                                            className="bg-blue-600 hover:bg-blue-700 text-white px-3 py-1 mt-2 rounded-lg transition flex items-center gap-2 text-sm"
+                        
                                             >
                                             <BookOpen size={16} />
                                                 Genesis 1:1
