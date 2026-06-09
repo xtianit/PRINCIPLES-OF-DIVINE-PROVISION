@@ -779,7 +779,7 @@ const [contentData, setContentData] = useState<ContentData>({
                                 </div>
                                 <div className="mb-6">
                                     <p className="text-4xl font-bold mb-2">
-                                        ₦5,000
+                                        ₦1,000 monthly
                                     </p>
                                     <p className="opacity-70">Full Access</p>
                                 </div>
